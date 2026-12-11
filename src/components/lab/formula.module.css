@@ -1,0 +1,19 @@
+/* Typeset formulas: STIX for math, coloured by who knows the value. */
+
+.formula {
+  font-family: var(--font-math-face);
+  font-variant-numeric: lining-nums tabular-nums;
+  white-space: pre-wrap;
+}
+.fVar { font-style: italic; font-weight: 700; }
+.fVar sub { font-style: normal; font-size: 0.68em; vertical-align: -0.22em; }
+.fVar[data-role='client'] { color: var(--client); }
+.fVar[data-role='server'] { color: var(--server); }
+.fVar[data-role='blind'] { color: var(--blind); }
+.fVar[data-role='ok'] { color: var(--ok); }
+.fVar[data-role='bad'] { color: var(--bad); }
+.fVar[data-role='neutral'] { color: var(--server); }
+.fNum { font-style: normal; font-weight: 700; }
+.fWord { font-family: var(--font-body); font-style: normal; font-size: 0.85em; color: var(--text-muted); }
+.fMono { font-family: var(--font-mono); font-style: normal; font-size: 0.78em; padding: 1px 6px; border-radius: 6px; background: var(--surface-inset); color: var(--ink); }
+.fOp { font-style: normal; padding: 0 0.08em; color: var(--text-muted); }

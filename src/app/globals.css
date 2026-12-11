@@ -1,0 +1,113 @@
+/*
+ * Warm paper and chestnut ink; the 3D scene carries the page and the UI stays quiet around it.
+ */
+:root {
+  /* page background behind the 3D canvas */
+  --sky-top: #5fa9e6;
+  --sky-mid: #bfe1f8;
+  --sky-low: #fad3a2;
+
+  /* surfaces */
+  --surface: #fffdf4;
+  --surface-inset: #f6ecd7;
+
+  /* text */
+  --ink: #4a3425;
+  --text: #4a3425;
+  --text-muted: #785f4b;
+
+  /* accents */
+  --meadow: #52b748;
+  --meadow-dark: #3a8f32;
+  --honey: #f5a631;
+
+  --focus: #2d95b8;
+
+  /* semantic ECC roles (synced with 3D palette.ts) */
+  --client: #0e7490;
+  --server: #c25e00;
+  --blind: #6d28d9;
+  --ok: #25853b;
+  --bad: #c93733;
+
+  --radius-pill: 999px;
+
+  --shadow-float: 0 8px 22px -10px rgba(74, 52, 37, 0.3);
+
+  --ease-out: cubic-bezier(0.25, 1, 0.5, 1); /* ease-out-quart */
+
+  /* one rounded family; weight and size carry hierarchy */
+  --font-head: var(--font-rounded), 'M PLUS Rounded 1c', system-ui, sans-serif;
+  --font-body: var(--font-rounded), 'M PLUS Rounded 1c', system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), 'JetBrains Mono', ui-monospace, monospace;
+  --font-math-face: var(--font-stix), 'STIX Two Text', 'Cambria Math', Georgia, serif;
+
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  height: 100%;
+  background: var(--sky-mid);
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+body {
+  min-height: 100%;
+  font-variant-numeric: tabular-nums;
+  display: flex;
+  flex-direction: column;
+  color: var(--text);
+  font-family: var(--font-body);
+  font-weight: 500;
+  line-height: 1.55;
+  background: linear-gradient(180deg, var(--sky-top) 0%, var(--sky-mid) 56%, var(--sky-low) 100%) fixed;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+code,
+kbd,
+samp {
+  font-family: var(--font-mono);
+}
+
+::selection {
+  background: #fde6a8;
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
